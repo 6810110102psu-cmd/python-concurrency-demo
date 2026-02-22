@@ -1,5 +1,4 @@
 # python-concurrency-demo
-# python-concurrency-demo
 ชื่อ-สกุล: นางสาวณัฐรินีย์ แพประสิทธิ์
 รหัสนักศึกษา: 6810110102
 
@@ -22,3 +21,4 @@
 
 ## สรุป ##
 Thread เหมาะกับI/O , asyncio  async/non-blocking ,Process Pool งานคำนวณหนัก
+
